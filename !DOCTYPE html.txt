@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BS Motors - TATA Commercial Vehicles | Advance Bookings</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <div class="logo-text">
+                        <span class="logo-bs">BS</span>
+                        <span class="logo-motors">MOTORS</span>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#vehicles">Vehicles</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="tata-badge">Authorized TATA Dealer</div>
+            <h1>BS Motors</h1>
+            <h2>Your Trusted Commercial Vehicle Partner</h2>
+            <p>Premium TATA Commercial Vehicles for Your Business Success</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Now</a>
+                <a href="#vehicles" class="btn btn-secondary"><i class="fas fa-truck"></i> View Vehicles</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Vehicles Sold</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">1000+</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Featured Vehicles -->
+    <section id="vehicles" class="vehicles-section">
+        <div class="container">
+            <h2 class="section-title">Our TATA Commercial Vehicles</h2>
+            <p class="section-subtitle">Choose from our wide range of reliable commercial vehicles</p>
+            
+            <div class="vehicle-filter">
+                <button class="filter-btn active" data-filter="all">All Vehicles</button>
+                <button class="filter-btn" data-filter="light">Light Commercial</button>
+                <button class="filter-btn" data-filter="medium">Medium Commercial</button>
+                <button class="filter-btn" data-filter="heavy">Heavy Commercial</button>
+            </div>
+
+            <div class="vehicles-grid">
+                <!-- Vehicle 1 - TATA Ace -->
+                <div class="vehicle-card" data-category="light">
+                    <div class="vehicle-badge">Best Seller</div>
+                    <div class="vehicle-image">
+                        <div class="vehicle-placeholder">
+                            <i class="fas fa-truck-pickup"></i>
+                            <span>TATA ACE</span>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>TATA Ace Gold</h3>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-weight-hanging"></i> 750 kg Payload</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel/CNG</span>
+                        </div>
+                        <p>India's most popular mini truck. Perfect for city logistics and last-mile delivery.</p>
+                        <div class="vehicle-price">
+                            <span class="price">Starting from</span>
+                            <span class="amount">₹ 6.35 Lakh*</span>
+                        </div>
+                        <div class="vehicle-features">
+                            <span><i class="fas fa-check"></i> Fuel Efficient</span>
+                            <span><i class="fas fa-check"></i> Low Maintenance</span>
+                            <span><i class="fas fa-check"></i> Compact Design</span>
+                        </div>
+                        <div class="vehicle-actions">
+                            <button class="btn btn-primary book-btn" data-vehicle="TATA Ace Gold" data-price="₹ 6.35 Lakh">Book Now</button>
+                            <button class="btn btn-outline enquiry-btn" data-vehicle="TATA Ace Gold">Enquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 2 - TATA Super Ace -->
+                <div class="vehicle-card" data-category="light">
+                    <div class="vehicle-image">
+                        <div class="vehicle-placeholder">
+                            <i class="fas fa-truck-pickup"></i>
+                            <span>SUPER ACE</span>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>TATA Super Ace</h3>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-weight-hanging"></i> 1 Ton Payload</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                        </div>
+                        <p>Enhanced mini truck with higher payload capacity for growing businesses.</p>
+                        <div class="vehicle-price">
+                            <span class="price">Starting from</span>
+                            <span class="amount">₹ 7.25 Lakh*</span>
+                        </div>
+                        <div class="vehicle-features">
+                            <span><i class="fas fa-check"></i> Higher Payload</span>
+                            <span><i class="fas fa-check"></i> Urban Friendly</span>
+                            <span><i class="fas fa-check"></i> Cost Effective</span>
+                        </div>
+                        <div class="vehicle-actions">
+                            <button class="btn btn-primary book-btn" data-vehicle="TATA Super Ace" data-price="₹ 7.25 Lakh">Book Now</button>
+                            <button class="btn btn-outline enquiry-btn" data-vehicle="TATA Super Ace">Enquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 3 - TATA Intra V30 -->
+                <div class="vehicle-card" data-category="light">
+                    <div class="vehicle-badge new">New Launch</div>
+                    <div class="vehicle-image">
+                        <div class="vehicle-placeholder">
+                            <i class="fas fa-truck"></i>
+                            <span>INTRA V30</span>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>TATA Intra V30</h3>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-weight-hanging"></i> 1.25 Ton Payload</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                        </div>
+                        <p>All-new pickup truck with modern styling and superior comfort.</p>
+                        <div class="vehicle-price">
+                            <span class="price">Starting from</span>
+                            <span class="amount">₹ 8.15 Lakh*</span>
+                        </div>
+                        <div class="vehicle-features">
+                            <span><i class="fas fa-check"></i> Modern Design</span>
+                            <span><i class="fas fa-check"></i> Comfortable Cabin</span>
+                            <span><i class="fas fa-check"></i> Powerful Engine</span>
+                        </div>
+                        <div class="vehicle-actions">
+                            <button class="btn btn-primary book-btn" data-vehicle="TATA Intra V30" data-price="₹ 8.15 Lakh">Book Now</button>
+                            <button class="btn btn-outline enquiry-btn" data-vehicle="TATA Intra V30">Enquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 4 - TATA 407 -->
+                <div class="vehicle-card" data-category="medium">
+                    <div class="vehicle-badge">Popular</div>
+                    <div class="vehicle-image">
+                        <div class="vehicle-placeholder">
+                            <i class="fas fa-truck-moving"></i>
+                            <span>TATA 407</span>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>TATA 407 Gold SFC</h3>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-weight-hanging"></i> 2.5 Ton Payload</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                        </div>
+                        <p>Legendary workhorse trusted by millions. Ideal for medium cargo transport.</p>
+                        <div class="vehicle-price">
+                            <span class="price">Starting from</span>
+                            <span class="amount">₹ 10.50 Lakh*</span>
+                        </div>
+                        <div class="vehicle-features">
+                            <span><i class="fas fa-check"></i> Trusted Brand</span>
+                            <span><i class="fas fa-check"></i> High Resale Value</span>
+                            <span><i class="fas fa-check"></i> Wide Network</span>
+                        </div>
+                        <div class="vehicle-actions">
+                            <button class="btn btn-primary book-btn" data-vehicle="TATA 407 Gold SFC" data-price="₹ 10.50 Lakh">Book Now</button>
+                            <button class="btn btn-outline enquiry-btn" data-vehicle="TATA 407 Gold SFC">Enquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 5 - TATA Ultra -->
+                <div class="vehicle-card" data-category="medium">
+                    <div class="vehicle-image">
+                        <div class="vehicle-placeholder">
+                            <i class="fas fa-truck-moving"></i>
+                            <span>ULTRA SERIES</span>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>TATA Ultra T.7</h3>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-weight-hanging"></i> 4.4 Ton Payload</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                        </div>
+                        <p>Modern ICV with advanced technology and excellent mileage.</p>
+                        <div class="vehicle-price">
+                            <span class="price">Starting from</span>
+                            <span class="amount">₹ 14.75 Lakh*</span>
+                        </div>
+                        <div class="vehicle-features">
+                            <span><i class="fas fa-check"></i> Premium Interior</span>
+                            <span><i class="fas fa-check"></i> Advanced Tech</span>
+                            <span><i class="fas fa-check"></i> Best-in-class Mileage</span>
+                        </div>
+                        <div class="vehicle-actions">
+                            <button class="btn btn-primary book-btn" data-vehicle="TATA Ultra T.7" data-price="₹ 14.75 Lakh">Book Now</button>
+                            <button class="btn btn-outline enquiry-btn" data-vehicle="TATA Ultra T.7">Enquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 6 - TATA LPT -->
+                <div class="vehicle-card" data-category="heavy">
+                    <div class="vehicle-image">
+                        <div class="vehicle-placeholder">
+                            <i class="fas fa-truck"></i>
+                            <span>LPT 1109</span>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>TATA LPT 1109</h3>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-weight-hanging"></i> 7.1 Ton Payload</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                        </div>
+                        <p>Heavy-duty performance for demanding logistics operations.</p>
+                        <div class="vehicle-price">
+                            <span class="price">Starting from</span>
+                            <span class="amount">₹ 16.25 Lakh*</span>
+                        </div>
+                        <div class="vehicle-features">
+                            <span><i class="fas fa-check"></i> High Power</span>
+                            <span><i class="fas fa-check"></i> Durable Build</span>
+                            <span><i class="fas fa-check"></i> Long Haul Ready</span>
+                        </div>
+                        <div class="vehicle-actions">
+                            <button class="btn btn-primary book-btn" data-vehicle="TATA LPT 1109" data-price="₹ 16.25 Lakh">Book Now</button>
+                            <button class="btn btn-outline enquiry-btn" data-vehicle="TATA LPT 1109">Enquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 7 - TATA Signa -->
+                <div class="vehicle-card" data-category="heavy">
+                    <div class="vehicle-badge">Premium</div>
+                    <div class="vehicle-image">
+                        <div class="vehicle-placeholder">
+                            <i class="fas fa-truck"></i>
+                            <span>SIGNA 3118</span>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>TATA Signa 3118.T</h3>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-weight-hanging"></i> 18 Ton Payload</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                        </div>
+                        <p>Premium tipper for mining and construction industries.</p>
+                        <div class="vehicle-price">
+                            <span class="price">Starting from</span>
+                            <span class="amount">₹ 28.50 Lakh*</span>
+                        </div>
+                        <div class="vehicle-features">
+                            <span><i class="fas fa-check"></i> Heavy Duty</span>
+                            <span><i class="fas fa-check"></i> Mining Ready</span>
+                            <span><i class="fas fa-check"></i> Premium Quality</span>
+                        </div>
+                        <div class="vehicle-actions">
+                            <button class="btn btn-primary book-btn" data-vehicle="TATA Signa 3118.T" data-price="₹ 28.50 Lakh">Book Now</button>
+                            <button class="btn btn-outline enquiry-btn" data-vehicle="TATA Signa 3118.T">Enquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle 8 - TATA Prima -->
+                <div class="vehicle-card" data-category="heavy">
+                    <div class="vehicle-badge new">Flagship</div>
+                    <div class="vehicle-image">
+                        <div class="vehicle-placeholder">
+                            <i class="fas fa-truck"></i>
+                            <span>PRIMA</span>
+                        </div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>TATA Prima 4028.S</h3>
+                        <div class="vehicle-specs">
+                            <span><i class="fas fa-weight-hanging"></i> 28 Ton GVW</span>
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                        </div>
+                        <p>World-class tractor-trailer for long-haul freight operations.</p>
+                        <div class="vehicle-price">
+                            <span class="price">Starting from</span>
+                            <span class="amount">₹ 35.00 Lakh*</span>
+                        </div>
+                        <div class="vehicle-features">
+                            <span><i class="fas fa-check"></i> World Class</span>
+                            <span><i class="fas fa-check"></i> Maximum Comfort</span>
+                            <span><i class="fas fa-check"></i> Fuel Efficient</span>
+                        </div>
+                        <div class="vehicle-actions">
+                            <button class="btn btn-primary book-btn" data-vehicle="TATA Prima 4028.S" data-price="₹ 35.00 Lakh">Book Now</button>
+                            <button class="btn btn-outline enquiry-btn" data-vehicle="TATA Prima 4028.S">Enquire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Vehicle Sales</h3>
+                    <p>New TATA commercial vehicles with complete documentation and registration support.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Finance Options</h3>
+                    <p>Easy EMI options with leading banks. Quick loan approval with minimal documentation.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Service Center</h3>
+                    <p>Authorized service center with trained technicians and genuine spare parts.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Insurance</h3>
+                    <p>Comprehensive vehicle insurance with best coverage at competitive premiums.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Exchange Offer</h3>
+                    <p>Best exchange value for your old vehicle. Upgrade to new TATA trucks easily.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support and roadside assistance for emergencies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <h2 class="section-title">Advance Booking</h2>
+            <p class="section-subtitle">Book your TATA commercial vehicle today and get exclusive offers!</p>
+            
+            <div class="booking-container">
+                <div class="booking-info">
+                    <h3><i class="fas fa-gift"></i> Booking Benefits</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Priority Delivery</li>
+                        <li><i class="fas fa-check-circle"></i> Special Discounts</li>
+                        <li><i class="fas fa-check-circle"></i> Free Accessories Worth ₹10,000</li>
+                        <li><i class="fas fa-check-circle"></i> Extended Warranty</li>
+                        <li><i class="fas fa-check-circle"></i> Free First Service</li>
+                        <li><i class="fas fa-check-circle"></i> Insurance Assistance</li>
+                    </ul>
+                    <div class="booking-contact">
+                        <h4>Need Help?</h4>
+                        <p><i class="fas fa-phone"></i> Call: +91 98765 43210</p>
+                        <p><i class="fas fa-whatsapp"></i> WhatsApp: +91 98765 43210</p>
+                    </div>
+                </div>
+                
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-header">
+                        <h3>Fill Booking Details</h3>
+                        <p>* All fields are required</p>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName"><i class="fas fa-user"></i> Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone"><i class="fas fa-phone"></i> Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="city"><i class="fas fa-map-marker-alt"></i> City *</label>
+                            <input type="text" id="city" name="city" placeholder="Your city" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="vehicleModel"><i class="fas fa-truck"></i> Select Vehicle *</label>
+                            <select id="vehicleModel" name="vehicleModel" required>
+                                <option value="">-- Choose a vehicle --</option>
+                                <optgroup label="Light Commercial Vehicles">
+                                    <option value="TATA Ace Gold">TATA Ace Gold - ₹6.35 Lakh</option>
+                                    <option value="TATA Super Ace">TATA Super Ace - ₹7.25 Lakh</option>
+                                    <option value="TATA Intra V30">TATA Intra V30 - ₹8.15 Lakh</option>
+                                </optgroup>
+                                <optgroup label="Medium Commercial Vehicles">
+                                    <option value="TATA 407 Gold SFC">TATA 407 Gold SFC - ₹10.50 Lakh</option>
+                                    <option value="TATA Ultra T.7">TATA Ultra T.7 - ₹14.75 Lakh</option>
+                                </optgroup>
+                                <optgroup label="Heavy Commercial Vehicles">
+                                    <option value="TATA LPT 1109">TATA LPT 1109 - ₹16.25 Lakh</option>
+                                    <option value="TATA Signa 3118.T">TATA Signa 3118.T - ₹28.50 Lakh</option>
+                                    <option value="TATA Prima 4028.S">TATA Prima 4028.S - ₹35.00 Lakh</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookingType"><i class="fas fa-clipboard-list"></i> Booking Type *</label>
+                            <select id="bookingType" name="bookingType" required>
+                                <option value="">-- Select type --</option>
+                                <option value="Purchase">Purchase (Cash/Loan)</option>
+                                <option value="Finance">Finance Inquiry</option>
+                                <option value="Test Drive">Test Drive</option>
+                                <option value="Exchange">Exchange Old Vehicle</option>
+                                <option value="Inquiry">General Inquiry</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="preferredDate"><i class="fas fa-calendar"></i> Preferred Date *</label>
+                            <input type="date" id="preferredDate" name="preferredDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="preferredTime"><i class="fas fa-clock"></i> Preferred Time</label>
+                            <select id="preferredTime" name="preferredTime">
+                                <option value="Morning (9AM-12PM)">Morning (9AM-12PM)</option>
+                                <option value="Afternoon (12PM-3PM)">Afternoon (12PM-3PM)</option>
+                                <option value="Evening (3PM-6PM)">Evening (3PM-6PM)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message"><i class="fas fa-comment"></i> Additional Requirements</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your business needs, specific requirements, or any questions..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" required>
+                            <span>I agree to the terms & conditions and privacy policy</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large btn-submit">
+                        <i class="fas fa-paper-plane"></i> Submit Booking Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About BS Motors</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Trusted TATA Commercial Vehicle Partner</h3>
+                    <p>BS Motors is an authorized dealer of TATA Commercial Vehicles with over 10 years of experience in serving businesses across the region. We are committed to providing quality vehicles, excellent service, and complete customer satisfaction.</p>
+                    <p>Our team of experienced professionals helps you choose the right vehicle for your business needs, arrange financing, and provide after-sales support that keeps your fleet running smoothly.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Authorized Dealer</h4>
+                                <p>Official TATA Motors partnership with genuine products</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Expert Team</h4>
+                                <p>Trained sales & service professionals</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-wrench"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Service Center</h4>
+                                <p>Fully equipped workshop with latest tools</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-hand-holding-usd"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Easy Finance</h4>
+                                <p>Tie-ups with leading banks for quick loans</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-placeholder">
+                        <i class="fas fa-building"></i>
+                        <span>BS MOTORS</span>
+                        <p>Authorized TATA Dealer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Excellent service! Bought my TATA 407 from BS Motors. The staff was very helpful and the finance process was smooth."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <span>Transport Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Best dealer in the area. I've purchased 5 TATA Ace vehicles for my delivery fleet. Great after-sales service!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SP</div>
+                        <div class="author-info">
+                            <h4>Suresh Patel</h4>
+                            <span>Logistics Company</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Professional team, transparent pricing, and quick delivery. Highly recommend BS Motors for commercial vehicles."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MJ</div>
+                        <div class="author-info">
+                            <h4>Mohammed Jabir</h4>
+                            <span>Construction Business</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Visit Our Showroom</h4>
+                                <p>BS Motors - TATA Commercial Vehicles</p>
+                                <p>Authorized Dealership</p>
+                                <a href="https://maps.app.goo.gl/5p6LK42HKTUY7icz6" target="_blank" class="btn btn-secondary btn-small">
+                                    <i class="fas fa-directions"></i> Get Directions
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Call Us</h4>
+                                <p><a href="tel:+919876543210">+91 98765 43210</a> (Sales)</p>
+                                <p><a href="tel:+919876543211">+91 98765 43211</a> (Service)</p>
+                                <p><a href="tel:+919876543212">+91 98765 43212</a> (Parts)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:sales@bsmotors.com">sales@bsmotors.com</a></p>
+                                <p><a href="mailto:service@bsmotors.com">service@bsmotors.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                
